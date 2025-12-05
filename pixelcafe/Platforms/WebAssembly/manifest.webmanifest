@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "pixelcafe",
+  "display": "standalone",
+  "name": "pixelcafe",
+  "short_name": "pixelcafe",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
